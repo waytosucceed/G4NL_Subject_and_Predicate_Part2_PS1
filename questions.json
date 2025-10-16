@@ -1,0 +1,243 @@
+{
+  "heading": "Subject and Predicate-II",
+  "topics": [
+    {
+      "heading": "Subject and Predicate-II",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Identify the complete subject in the sentence below:<br>\"The small cat with white paws slept under the table.\"",
+    "options": [
+      { "text": "The small cat" },
+      { "text": "The small cat with white paws" },
+      { "text": "Slept under the table" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Which part of the sentence is the complete predicate?<br>\"The children played games in the garden.\"",
+    "options": [
+      { "text": "The children" },
+      { "text": "Played games" },
+      { "text": "Played games in the garden" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Identify the compound subject:<br>\"Mum and Dad went shopping.\"",
+    "options": [
+      { "text": "Mum and Dad" },
+      { "text": "Mum" },
+      { "text": "Dad and Shopping" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Choose the sentence with a compound predicate.",
+    "options": [
+      { "text": "The dog barked loudly." },
+      { "text": "The dog barked and ran away." },
+      { "text": "The beautiful barking dog." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "What is the complete subject in this sentence?<br>\"Those tall trees in the corner are eucalyptus trees.\"",
+    "options": [
+      { "text": "Those tall trees" },
+      { "text": "Those tall trees in the corner" },
+      { "text": "Are eucalyptus trees" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Identify the compound predicate:<br>\"The boys played football and drank juice.\"",
+    "options": [
+      { "text": "Played football" },
+      { "text": "The boys" },
+      { "text": "Played football and drank juice" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Choose the sentence with a complete predicate:<br>\"The girl in the blue dress sang beautifully.\"",
+    "options": [
+      { "text": "The girl" },
+      { "text": "Sang beautifully" },
+      { "text": "blue dress sang beautifully" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Which part is the complete subject?<br>\"My friends from school love cricket.\"",
+    "options": [
+      { "text": "My friends from school" },
+      { "text": "My friends" },
+      { "text": "Love cricket" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Identify the compound subject:<br>\"Tom, Jerry, and Spike played in the yard.\"",
+    "options": [
+      { "text": "Played in the yard" },
+      { "text": "Tom, Jerry" },
+      { "text": "Tom, Jerry, and Spike" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Choose the compound predicate in this sentence:<br>\"The little girl danced and twirled on stage.\"",
+    "options": [
+      { "text": "The little girl" },
+      { "text": "Danced and twirled on stage" },
+      { "text": "Twirled on stage" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "What is the complete subject?<br>\"A group of tourists visited the museum.\"",
+    "options": [
+      { "text": "A group of tourists" },
+      { "text": "A group of tourists visited" },
+      { "text": "Visited the museum" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Identify the compound predicate:<br>\"He washed the dishes and cleaned the floor.\"",
+    "options": [
+      { "text": "Washed the dishes" },
+      { "text": "He and cleaned" },
+      { "text": "Washed the dishes and cleaned the floor" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Choose the complete subject:<br>\"The noisy crowd at the concert cheered loudly.\"",
+    "options": [
+      { "text": "The noisy crowd" },
+      { "text": "The noisy crowd at the concert" },
+      { "text": "The noisy crowd at the concert cheered" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "What is the complete predicate?<br>\"The train arrived late due to the fog.\"",
+    "options": [
+      { "text": "The train" },
+      { "text": "Arrived late due to the fog" },
+      { "text": "Due to the fog" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "Identify the complete predicate:<br>\"My uncle travels by train every Monday.\"",
+    "options": [
+      { "text": "Travels by train every Monday" },
+      { "text": "Travels by train" },
+      { "text": "My uncle" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "What is the compound subject?<br>\"The pencil and eraser are in the drawer.\"",
+    "options": [
+      { "text": "The pencil" },
+      { "text": "The pencil and eraser" },
+      { "text": "Are in the drawer" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Identify the complete subject:<br>\"That beautiful painting in the hall was made by my aunt.\"",
+    "options": [
+      { "text": "That beautiful painting in the hall" },
+      { "text": "That beautiful painting" },
+      { "text": "Was made by my aunt" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Identify the compound subject:<br>\"The dog, the cat, and the rabbit slept peacefully.\"",
+    "options": [
+      { "text": "The dog, the cat" },
+      { "text": "The dog, the cat, and the rabbit" },
+      { "text": "The cat and the rabbit" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": "Choose the compound predicate:<br>\"Dad washed the car and mowed the lawn.\"",
+    "options": [
+      { "text": "Dad" },
+      { "text": "Washed the car" },
+      { "text": "Washed the car and mowed the lawn" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "Identify the complete subject:<br>\"The oldest castle in the country is near the river.\"",
+    "options": [
+      { "text": "The oldest castle" },
+      { "text": "The oldest castle in the country" },
+      { "text": "Is near the river" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word towering mean?",
+    "options": [
+      { "text": "Very small or short" },
+      { "text": "Very tall or high" },
+      { "text": "Very colourful" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Who were the pharaohs in ancient Egypt?",
+    "options": [
+      { "text": "Farmers" },
+      { "text": "Builders" },
+      { "text": "Kings or rulers" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": "What were scrolls used for in ancient times?",
+    "options": [
+      { "text": "Eating food" },
+      { "text": "Writing or keeping records" },
+      { "text": "Playing games" }
+    ],
+    "answer": 1
+  }
+]
+
+
+
+    }
+  ]
+}
